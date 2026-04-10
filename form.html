@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+    <link rel="stylesheet" href="asset/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><img class="logo" src="asset/img/logo.png" alt="Logo SMK Negeri 2 Surakarta"> SMK Negeri 2 Surakarta</a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="form.html">Form Pendaftaran</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container form-page">
+        <section class="form-panel">
+            <h1>Form Pendaftaran Calon Siswa</h1>
+            <p>Isi data dengan lengkap dan unggah berkas yang dibutuhkan untuk melanjutkan proses pendaftaran.</p>
+            <div id="notification" class="notification hidden"></div>
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="fullName">Nama Lengkap</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Nomor Telepon</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="birthDate">Tanggal Lahir</label>
+                    <input type="date" id="birthDate" name="birthDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Alamat</label>
+                    <textarea id="address" name="address" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="schoolOrigin">Sekolah Asal</label>
+                    <input type="text" id="schoolOrigin" name="schoolOrigin" required>
+                </div>
+                <div class="form-group">
+                    <label for="documentUpload">Unggah Berkas</label>
+                    <input type="file" id="documentUpload" name="documentUpload" accept="image/*,.pdf" required>
+                </div>
+                <button type="submit" class="btn submit-btn">Kirim Pendaftaran</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 SMK Negeri 2 Surakarta. Semua hak dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="asset/javascript/script.js"></script>
+</body>
+</html>
