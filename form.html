@@ -30,6 +30,10 @@
                     <input type="text" id="fullName" name="fullName" required>
                 </div>
                 <div class="form-group">
+                    <label for="NIK">NIK</label>
+                    <input type="text" id="NIK" name="NIK" inputmode="numeric" maxlength="16" pattern="\d{16}" required>
+                </div>
+                <div class="form-group">
                     <label for="email">Email</label>
                     <input type="email" id="email" name="email" required>
                 </div>
@@ -48,6 +52,15 @@
                 <div class="form-group">
                     <label for="schoolOrigin">Sekolah Asal</label>
                     <input type="text" id="schoolOrigin" name="schoolOrigin" required>
+                </div>
+                <div class="form-group">
+                    <label for="registration">Jalur Pendaftaran</label>
+                    <select id="registration" name="regist" required>
+                        <option value="">Pilih Jalur Pendaftaran</option>
+                        <option value="zonasi">Zonasi</option>
+                        <option value="prestasi">Prestasi</option>
+                        <option value="umum">Umum</option>
+                    </select>
                 </div>
                 <div class="form-group">
                     <label for="documentUpload">Unggah Berkas</label>
