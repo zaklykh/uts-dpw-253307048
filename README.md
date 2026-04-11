@@ -6,6 +6,7 @@ Selamat datang di repositori **UTS - Desain dan Pemrograman Web**. Repositori in
 * **Nama:** Habibi Zakly Khairullah
 * **NIM:** 253307048
 * **Program Studi:** Teknologi Informasi
+* **Kelas:** 2B
 * **Kampus:** Politeknik Negeri Madiun
 
 ## 📚 Deskripsi Project UTS Desain & Pemrograman Web
