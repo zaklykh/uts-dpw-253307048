@@ -114,6 +114,17 @@ img {
     line-height: 1.75;
 }
 
+.banner {
+    padding: 2rem 0;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
 .btn {
     display: inline-flex;
     align-items: center;
